@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+- family-names: "Luu"
+  given-names: "Ryan"
+  email: "ryan.luu@ryanluu.dev"
+  orcid: "https://orcid.org/0009-0004-0813-879X"
+- family-names: "Bal"
+  given-names: "Armaan"
+  email: "armaansinghbal@gmail.com"
+- family-names: "Ononuju"
+  given-names: "Chioma"
+  email: "cononuju34@gmail.com"
+title: "Slushosphere"
+abstract: "A project to make slushies in the stratosphere via high-altitude balloons."
+license: MIT
+repository-code: "https://github.com/ryanlua/slushosphere"
